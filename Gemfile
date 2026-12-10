@@ -19,7 +19,7 @@ gem "tzinfo-data", platforms: %i[ windows jruby ]
 gem "solid_cache"
 gem "solid_queue"
 gem "solid_cable"
-gem "sidekiq", "~> 8.0"
+gem "sidekiq", "~> 8.1"
 
 # Motor Admin uses Devise authentication for platform administrators.
 gem "motor-admin", "~> 0.5"
